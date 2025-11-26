@@ -2,7 +2,7 @@
 
 A modern iOS game reviewing application built with SwiftUI, featuring offline-first architecture with Core Data persistence and Firebase integration.
 
-## 📱 Purpose & Target Audience
+## Purpose & Target Audience
 
 **Purpose**: GameReviewer solves the problem of fragmented game information and reviews by providing a centralized platform where gamers can discover, review, and rate games across multiple platforms.
 
@@ -13,7 +13,7 @@ A modern iOS game reviewing application built with SwiftUI, featuring offline-fi
 
 **Real-World Problem Solved**: Helps users make informed purchasing decisions by providing authentic community-driven reviews and ratings, reducing the risk of buying disappointing games.
 
-## ✨ Features
+## Features
 
 ### User Features
 - **Browse Games**: Grid-based game catalog with search functionality
@@ -29,7 +29,7 @@ A modern iOS game reviewing application built with SwiftUI, featuring offline-fi
 - **Platform Selection**: Multi-platform support (PC, PlayStation, Xbox, etc.)
 - **Style Tagging**: Categorize games by genre and style
 
-### 1. ✅ SwiftUI Components & Customization
+### 1. SwiftUI Components & Customization
 
 **Advanced UI Elements:**
 - Custom SwiftUI components: `GameCardView`, `RatingStarsView`, `SearchBarView`, `AddReviewView`
@@ -46,7 +46,7 @@ GameCardView(game: game)
     .pressAnimation()
 ```
 
-### 2. ✅ Navigation & Architecture
+### 2. Navigation & Architecture
 
 **NavigationStack Implementation:**
 - Modern SwiftUI navigation with `NavigationStack`
@@ -59,7 +59,7 @@ GameCardView(game: game)
 - Observable pattern for reactive UI updates
 - Clean data flow from Services → ViewModels → Views
 
-### 3. ✅ Data Persistence & Networking
+### 3. Data Persistence & Networking
 
 **Core Data Implementation:**
 - Three entities: `GameEntity`, `ReviewEntity`, `CachedUserEntity`
@@ -79,7 +79,7 @@ let cachedGames = CoreDataManager.shared.fetchGames()
 // Then fetch from Firebase and update cache
 ```
 
-### 4. ✅ Advanced iOS Features
+### 4. Advanced iOS Features
 
 **Custom Animations:**
 - Shimmer effect for loading states
@@ -91,7 +91,7 @@ let cachedGames = CoreDataManager.shared.fetchGames()
 - Custom FlowLayout for platform/style tags
 - Dynamic sizing based on screen dimensions
 
-## 🏗️ Architecture
+## Architecture
 
 ### MVVM Pattern
 
